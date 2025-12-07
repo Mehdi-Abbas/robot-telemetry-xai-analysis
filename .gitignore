@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+env/
+
+# Models (too large)
+*.h5
+*.pkl
+
+# Data files (if large)
+Data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

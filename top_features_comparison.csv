@@ -1,0 +1,16 @@
+XGBoost_Feature,XGBoost_Score,SVM_SHAP_Feature,SVM_SHAP_Score
+setpoint_raw-global_latitude,0.34161764,setpoint_raw-global_longitude,0.3842844747023426
+setpoint_raw-global_longitude,0.3347149,setpoint_raw-global_header.seq,0.37260763599396646
+setpoint_raw-global_Time,0.22069266,setpoint_raw-global_Time,0.3683714705221137
+setpoint_raw-global_altitude,0.060779583,setpoint_raw-global_altitude,0.312748043199886
+setpoint_raw-global_header.seq,0.02846058,setpoint_raw-global_latitude,0.14419063446122954
+battery_header.seq,0.0137346275,vfr_hud_throttle,0.017722762030311777
+battery_power,0.0,state_header.seq,0.016478640777001195
+velocity_magnitude,0.0,vfr_hud_Time,0.01508702880738861
+RSSI_Quality,0.0,rc-out_Time,0.014539654218130464
+RSSI_Time,0.0,rc-out_channels_3,0.014512690217443723
+state_system_status,0.0,global_position-global_header.stamp.secs,0.013898690749929965
+Used_RAM_MB,0.0,battery_Time,0.013845570561878835
+RAM_Time,0.0,imu-data_orientation.w,0.013620319501605202
+CPU_Percent,0.0,global_position-local_twist.twist.linear.y,0.013510854614391481
+CPU_Time,0.0,rc-out_channels_1,0.013427711552255821
